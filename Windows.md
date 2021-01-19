@@ -30,6 +30,13 @@
 * > Windows 95 incluía Internet Explorer, el navegador web que tantos años ha estado acompañando al sistema y por lo tanto, el soporte de Internet.
 
 ## Windows 98 (1998)
+![imagen windows 98](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_8f.jpeg)
+
+* > Windows 98 fue fuertemente criticado por su lentitud y falta de confiabilidad.
+* > Los problemas se solucionaron con la segunda edición (Windows 98 SE) un año después, pero hubo más controversias en la interfaz de usuario con la integración de Internet Explorer en el diseño y en el Explorador de Windows.
+
+## Windows ME (2000)
+
 
 
 
