@@ -1,5 +1,5 @@
 # Versiones de Windows 
-![imagen windows](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/windows-10.jpg)
+
 
 * > Windows no siempre fue conocido como Windows. Si una rosa con cualquier otro nombre hubiera tenido un olor tan dulce, entonces todos estaríamos usando Interlace Manager cada vez que encendiéramos nuestras computadoras. Así fue como comenzó todo para el proyecto de Microsoft en 1981, cuando lo que se convirtió en Windows se desarrolló por primera vez.
 
@@ -77,6 +77,11 @@
 * > Windows 8.1 fue recibido con muchos más elogios y en general le gustó a la mayoría. También se redujo, lo que permitió que Windows se instalara en computadoras con especificaciones más bajas que incluyen tan solo 1 GB de RAM y 16 GB de almacenamiento.
 
 ## Windows 10 (2015)
+![imagen windows 10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/microsoft-windows-10-ligero.jpg)
+
+* > Windows 10 restauró el diseño probado y comprobado del sistema operativo mientras le da nueva vida con un diseño fresco, limpio y moderno.
+* > Apareció el soporte para el inicio de sesión con huellas dactilares y reconocimiento facial, lo que permitió una experiencia de inicio de sesión mucho más fácil de usar en tabletas y dispositivos móviles.
+* > Windows 10, Microsoft también cambió la forma en que el sistema operativo obtuvo sus actualizaciones, tanto que los parches, controladores y más se descargan e instalan automáticamente sin la necesidad de que los usuarios participen.
 
 
 
