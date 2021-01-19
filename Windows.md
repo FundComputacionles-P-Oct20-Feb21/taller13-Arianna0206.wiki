@@ -83,6 +83,11 @@
 * > Apareció el soporte para el inicio de sesión con huellas dactilares y reconocimiento facial, lo que permitió una experiencia de inicio de sesión mucho más fácil de usar en tabletas y dispositivos móviles.
 * > Windows 10, Microsoft también cambió la forma en que el sistema operativo obtuvo sus actualizaciones, tanto que los parches, controladores y más se descargan e instalan automáticamente sin la necesidad de que los usuarios participen.
 
+### Referencias Bibliográficas 
+https://cincodias.elpais.com/cincodias/2015/07/28/lifestyle/1438071941_268642.html
+https://www.adslzone.net/esenciales/windows-10/versiones-windows/
+https://www.pocket-lint.com/es-es/aplicaciones/noticias/microsoft/99134-breve-historia-de-microsoft-windows
+
 
 
 
