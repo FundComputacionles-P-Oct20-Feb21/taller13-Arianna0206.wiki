@@ -44,6 +44,13 @@
 * > ME fue criticado por su inestabilidad (tristemente cierto) y a menudo se lo mencionaba con siglas alternativas como Mistake Edition.
 
 ## Windows XP (2001)
+![imagen Windows XP](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_91.jpeg)
+
+* > Windows XP incorporó funciones como el cifrado de archivos del sistema, soporte para redes WiFi, la asistencia remota y su versión de 64 bits, lo cual provocó una explosión en el mercado de los sistemas operativos. 
+* > Destaca las grandes mejoras en la interfaz de usuario, con nuevos iconos, menús y opciones que permitían a los usuarios profundizar y controlar mucho más todo tipo de tareas sobre el sistema. También llegó con un gran incremento de velocidad y agilidad.
+
+## Windows Vista (2006)
+
 
 
 
