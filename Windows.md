@@ -70,9 +70,14 @@
 * > La escasa aceptación de la interfaz Metro por parte de los usuarios hizo que Microsoft lanzase Windows 8.1 para intentar dar respuesta a los usuarios que echaban de menos algunos elementos tradicionales del sistema y que recuperaba algunas de las características. 
 
 ## Windows 8.1 (2013)
+![imagen windows 8.1](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/win81startscreen1_1020.1419980317.0.jpg)
 
+* > Microsoft lanzó Windows 8.1, una actualización gratuita para los usuarios de Windows 8 que tenía como objetivo solucionar muchos de los problemas de los que la gente se quejaba en ese momento.
+* > Incluyeron la mejora de varias aplicaciones, cambios en la pantalla de Inicio y una variedad de mejoras en la usabilidad y el diseño general.
+* > Windows 8.1 fue recibido con muchos más elogios y en general le gustó a la mayoría. También se redujo, lo que permitió que Windows se instalara en computadoras con especificaciones más bajas que incluyen tan solo 1 GB de RAM y 16 GB de almacenamiento.
 
-* > 
+## Windows 10 (2015)
+
 
 
 
