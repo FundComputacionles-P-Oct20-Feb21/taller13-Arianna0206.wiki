@@ -12,17 +12,26 @@
 ## Windows 2.0 (1987)
 ![imagen windows 2.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_8c.jpeg)
 
-* > Windows 2.0 abrió la memoria expandida para que la usen los programas,Significó una mayor capacidad para realizar múltiples tareas.El sistema introdujo nuevos atajos de teclado y las ahora famosas aplicaciones de Excel y Word. Sin embargo, el verdadero impulso para el sistema operativo fue que el popular software de autoedición Aldus PageMaker.
+* > Windows 2.0 abrió la memoria expandida para que la usen los programas,Significó una mayor capacidad para realizar múltiples tareas.El sistema introdujo nuevos atajos de teclado y las ahora famosas aplicaciones de Excel y Word. 
+* > El verdadero impulso para el sistema operativo fue que el popular software de autoedición Aldus PageMaker.
 * > Fue la primera pieza importante de software de terceros que llegó tanto en Windows como en Mac.El sistema era ahora, en un nivel, igual al de Apple.
 
 ## Windows 3.0, 3.1 y 3.11 (1990)
 ![imagen windows 3.0, 3.1 y 3.11](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_8d.jpeg)
 
-* > Windows 3.0 fue el primer éxito de Microsoft en el sentido comercial. La introducción de la memoria virtual y las tarjetas VGA significó una plataforma más eficiente, más poderosa y con más capacidad gráfica. La memoria virtual pudo engañar a las aplicaciones para que pensaran que estaban usando grandes bloques de espacio de direcciones cuando en realidad estaba fragmentado y, a menudo, se derramaba en el disco de almacenamiento en lugar de simplemente usar la RAM.
-* > Windows 3.1 fue lanzado en reacción al software del sistema operativo OS.Contenía las mismas correcciones de errores y soporte multimedia. Para cuando salió la versión 3.11, Microsoft se había asegurado de haber superado la amenaza de IBM y Windows se había convertido en 32 bits. 
-* > Durante el mismo período, Microsoft había agregado más características al estilo de Mac OS a su sistema operativo hasta que el antiguo empleador demandó a la compañía bajo 189 cargos relacionados con el "aspecto" de Apple de Windows. De ellos, 179 fueron descartados y los últimos 10 se consideraron ideas que simplemente no tenían derechos de autor.
+* > Windows 3.0 la introducción de la memoria virtual y las tarjetas VGA significó una plataforma más eficiente, más poderosa y con más capacidad gráfica. La memoria virtual pudo engañar a las aplicaciones para que pensaran que estaban usando grandes bloques de espacio de direcciones cuando en realidad estaba fragmentado y, a menudo, se derramaba en el disco de almacenamiento en lugar de simplemente usar la RAM.
+* > Windows 3.1 fue lanzado en reacción al software del sistema operativo OS contenía las mismas correcciones de errores y soporte multimedia. Para cuando salió la versión 3.11, Microsoft se había asegurado de haber superado la amenaza de IBM y Windows se había convertido en 32 bits. 
+* > Microsoft había agregado más características al estilo de Mac OS a su sistema operativo hasta que el antiguo empleador demandó a la compañía bajo 189 cargos relacionados con el "aspecto" de Apple de Windows.
 
 ## Windows 95 (1995)
+![imagen windows 95](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_8e.jpeg)
+
+* > Una versión con una interfaz gráfica donde se incluye el menú de inicio, la barra de tareas, la capacidad para maximizar y minimizar ventanas y algunos juegos multimedia. 
+* > Windows 95 incluía Internet Explorer, el navegador web que tantos años ha estado acompañando al sistema y por lo tanto, el soporte de Internet.
+
+## Windows 98 (1998)
+
+
 
 
 
