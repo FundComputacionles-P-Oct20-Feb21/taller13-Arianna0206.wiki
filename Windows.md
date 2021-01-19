@@ -63,7 +63,7 @@
 * > Añadía soporte multi touch, un Windows Shell rediseñado, nueva barra de tareas, sistema de red, mejoras en el rendimiento y su velocidad y una reducción del consumo de recursos. Además, introdujo el nuevo diseño de la barra de tareas, dejándola más ancha, y un sistema con iconos de mayor tamaño. 
 
 ## Windows 8 (2012)
-![imagen windows 8](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/windows-8-1-escritorio.jpg)
+![imagen windows 8](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/450_1000-1.jpg)
 
 * > Se centró en dispositivos de pantalla táctil y fue diseñada con ese fin con un nuevo sistema de interfaz de usuario que dejó a muchos confundidos y frustrados.
 * > Esto supuso también la eliminación del clásico menú de Inicio de Windows por Tiles, algo que no fue del agrado de la gran mayoría de usuarios. 
