@@ -43,6 +43,8 @@
 * > Mejoró las capacidades multimedia e Internet con la introducción de Windows Movie Maker, así como Universal Plug and Play, que permitió un enfoque automático mucho más fluido para conectar dispositivos de red.
 * > ME fue criticado por su inestabilidad (tristemente cierto) y a menudo se lo mencionaba con siglas alternativas como Mistake Edition.
 
+## Windows XP (2001)
+
 
 
 
