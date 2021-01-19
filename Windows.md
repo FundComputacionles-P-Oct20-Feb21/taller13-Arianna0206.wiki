@@ -53,11 +53,16 @@
 ![imagen Windows Vista](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_92.jpeg)
 
 * > Vista fue un fracaso. Se convirtió en uno de los sistemas operativos más polémicos de Microsoft.
-* > Windows Aero con sus diseños más estéticos, Vista también tenía un fuerte enfoque en la seguridad, aunque el Control de cuentas de usuario, esas ventanas emergentes que se obtienen cuando instala cosas, irritaba a los usuarios.
-* > Los continuos problemas, la lentitud y sobrecargas, hicieron sombra a todas las novedades gráficas.
+* > Windows Aero con sus diseños más estéticos, Vista también tenía un fuerte enfoque en la seguridad, aunque el Control de cuentas de usuario, esas ventanas emergentes que se obtienen cuando instala cosas, irritaba a los usuarios. Los continuos problemas, la lentitud y sobrecargas, hicieron sombra a todas las novedades gráficas.
 * > Pero un grupo que se mostró complacido fueron los jugadores ya que Vista incluyó DirectX 10, que les ofreció una diversión gráfica aún mejor que nunca. 
 
 ## Windows 7 (2009)
+![imagen windows 7](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/windows-7.jpg)
+
+* > Windows 7 fue la solución al fiasco de Windows Vista que resultó una de las versiones más importantes del sistema operativo de Microsoft.
+* > Añadía soporte multi touch, un Windows Shell rediseñado, nueva barra de tareas, sistema de red, mejoras en el rendimiento y su velocidad y una reducción del consumo de recursos. Además, introdujo el nuevo diseño de la barra de tareas, dejándola más ancha, y un sistema con iconos de mayor tamaño. 
+
+## Windows 8 (2012)
 
 
 
