@@ -36,6 +36,12 @@
 * > Los problemas se solucionaron con la segunda edición (Windows 98 SE) un año después, pero hubo más controversias en la interfaz de usuario con la integración de Internet Explorer en el diseño y en el Explorador de Windows.
 
 ## Windows ME (2000)
+![imagen windows ME](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_90.jpeg)
+
+* > Windows ME - Millennium Edition - nunca recibió mucho cariño y debe ser marcado como un fracaso.
+* > ME tenía el mismo núcleo que Windows 98 pero adoptó muchas de las características del último participante de la gama NT: el muy popular Windows 2000.
+* > Mejoró las capacidades multimedia e Internet con la introducción de Windows Movie Maker, así como Universal Plug and Play, que permitió un enfoque automático mucho más fluido para conectar dispositivos de red.
+* > ME fue criticado por su inestabilidad (tristemente cierto) y a menudo se lo mencionaba con siglas alternativas como Mistake Edition.
 
 
 
