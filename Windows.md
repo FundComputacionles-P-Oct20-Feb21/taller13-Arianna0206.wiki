@@ -50,6 +50,14 @@
 * > Destaca las grandes mejoras en la interfaz de usuario, con nuevos iconos, menús y opciones que permitían a los usuarios profundizar y controlar mucho más todo tipo de tareas sobre el sistema. También llegó con un gran incremento de velocidad y agilidad.
 
 ## Windows Vista (2006)
+![imagen Windows Vista](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_92.jpeg)
+
+* > Vista fue un fracaso. Se convirtió en uno de los sistemas operativos más polémicos de Microsoft.
+* > Windows Aero con sus diseños más estéticos, Vista también tenía un fuerte enfoque en la seguridad, aunque el Control de cuentas de usuario, esas ventanas emergentes que se obtienen cuando instala cosas, irritaba a los usuarios.
+* > Los continuos problemas, la lentitud y sobrecargas, hicieron sombra a todas las novedades gráficas.
+* > Pero un grupo que se mostró complacido fueron los jugadores ya que Vista incluyó DirectX 10, que les ofreció una diversión gráfica aún mejor que nunca. 
+
+## Windows 7 (2009)
 
 
 
