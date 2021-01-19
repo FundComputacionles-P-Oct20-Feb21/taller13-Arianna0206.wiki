@@ -1,7 +1,7 @@
 # Versiones de Windows 
 ![imagen windows](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/windows-10.jpg)
 
-* Windows no siempre fue conocido como Windows. Si una rosa con cualquier otro nombre hubiera tenido un olor tan dulce, entonces todos estaríamos usando Interlace Manager cada vez que encendiéramos nuestras computadoras. Así fue como comenzó todo para el proyecto de Microsoft en 1981, cuando lo que se convirtió en Windows se desarrolló por primera vez.
+* > Windows no siempre fue conocido como Windows. Si una rosa con cualquier otro nombre hubiera tenido un olor tan dulce, entonces todos estaríamos usando Interlace Manager cada vez que encendiéramos nuestras computadoras. Así fue como comenzó todo para el proyecto de Microsoft en 1981, cuando lo que se convirtió en Windows se desarrolló por primera vez.
 
 ##  Windows 1.0 (1985)
 ![imagen windows 1.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_8b.jpeg)
@@ -12,13 +12,18 @@
 ## Windows 2.0 (1987)
 ![imagen windows 2.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_8c.jpeg)
 
-* Windows 2.0 abrió la memoria expandida para que la usen los programas,Significó una mayor capacidad para realizar múltiples tareas.El sistema introdujo nuevos atajos de teclado y las ahora famosas aplicaciones de Excel y Word. Sin embargo, el verdadero impulso para el sistema operativo fue que el popular software de autoedición Aldus PageMaker.
-* Fue la primera pieza importante de software de terceros que llegó tanto en Windows como en Mac.El sistema era ahora, en un nivel, igual al de Apple.
+* > Windows 2.0 abrió la memoria expandida para que la usen los programas,Significó una mayor capacidad para realizar múltiples tareas.El sistema introdujo nuevos atajos de teclado y las ahora famosas aplicaciones de Excel y Word. Sin embargo, el verdadero impulso para el sistema operativo fue que el popular software de autoedición Aldus PageMaker.
+* > Fue la primera pieza importante de software de terceros que llegó tanto en Windows como en Mac.El sistema era ahora, en un nivel, igual al de Apple.
 
 ## Windows 3.0, 3.1 y 3.11 (1990)
 ![imagen windows 3.0, 3.1 y 3.11](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_8d.jpeg)
 
-* 
+* > Windows 3.0 fue el primer éxito de Microsoft en el sentido comercial. La introducción de la memoria virtual y las tarjetas VGA significó una plataforma más eficiente, más poderosa y con más capacidad gráfica. La memoria virtual pudo engañar a las aplicaciones para que pensaran que estaban usando grandes bloques de espacio de direcciones cuando en realidad estaba fragmentado y, a menudo, se derramaba en el disco de almacenamiento en lugar de simplemente usar la RAM.
+* > Windows 3.1 fue lanzado en reacción al software del sistema operativo OS.Contenía las mismas correcciones de errores y soporte multimedia. Para cuando salió la versión 3.11, Microsoft se había asegurado de haber superado la amenaza de IBM y Windows se había convertido en 32 bits. 
+* > Durante el mismo período, Microsoft había agregado más características al estilo de Mac OS a su sistema operativo hasta que el antiguo empleador demandó a la compañía bajo 189 cargos relacionados con el "aspecto" de Apple de Windows. De ellos, 179 fueron descartados y los últimos 10 se consideraron ideas que simplemente no tenían derechos de autor.
+
+## Windows 95 (1995)
+
 
 
 
