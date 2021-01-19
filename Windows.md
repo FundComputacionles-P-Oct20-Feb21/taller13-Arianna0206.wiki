@@ -15,5 +15,7 @@
 * Windows 2.0 abrió la memoria expandida para que la usen los programas,Significó una mayor capacidad para realizar múltiples tareas.El sistema introdujo nuevos atajos de teclado y las ahora famosas aplicaciones de Excel y Word. Sin embargo, el verdadero impulso para el sistema operativo fue que el popular software de autoedición Aldus PageMaker.
 * Fue la primera pieza importante de software de terceros que llegó tanto en Windows como en Mac.El sistema era ahora, en un nivel, igual al de Apple.
 
+## Windows 3.0, 3.1 y 3.11 (1990)
+
 
 
