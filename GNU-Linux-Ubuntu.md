@@ -75,4 +75,7 @@
 
 * > Esta versión marca el fin de Ubuntu Netbook Edition, puesto que se ha decidido fusionarla con la edición de escritorio. Esta versión recibió varios cambios en su apariencia, partiendo por la implementación de la interfaz de usuario Unity que incluye un lanzador izquierdo, un tablero con acceso a aplicaciones y una barra superior con indicadores y menús. Debido a Unity, no se utilizó GNOME Shell, ya que Unity es el shell creado por Canonical para Ubuntu, pero sí se emplearon todas las demás herramientas y aplicaciones de GNOME, como es habitual. En esta versión, Unity funciona con Compiz como compositor de ventanas, siendo este último mucho más rápido que el anterior compositor Mutter, utilizado en la versión 10.10 Netbook Edition.
 
+## Ubuntu 11.10 (13 de octubre de 2011)
+
+
 
