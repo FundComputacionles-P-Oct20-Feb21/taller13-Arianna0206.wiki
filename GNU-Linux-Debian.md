@@ -16,7 +16,7 @@
 
 ## La versión 1.0 nunca fue publicada
 * > Infomagic, un proveedor de CD, distribuyó accidentalmente una versión de desarrollo de Debian y la denominó 1.0. 
-* > Bruce Perens explica que la información incluida en el juego de 5 CD "Recurso para el Desarrollador de Linux Infomagic" ,noviembre de 1995 como «Debian 1.0» no es la versión 1.0 de Debian, sino una versión de desarrollo temprana que está solo parcialmente en formato ELF, que probablemente no iniciará o no se ejecutará correctamente, y que no presentará la calidad de un sistema Debian publicado. 
+* > Bruce Perens explica que la información incluida en el juego de 5 CD "Recurso para el Desarrollador de Linux Infomagic" ,noviembre de 1995 como Debian 1.0 no es la versión 1.0 de Debian, sino una versión de desarrollo temprana que está solo parcialmente en formato ELF, que probablemente no iniciará o no se ejecutará correctamente, y que no presentará la calidad de un sistema Debian publicado. 
 
 ## Debian 1.1 Buzz (17 de junio de 1996)
 ![imagen Debian 1.1](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian_1.1_buzz.jpg)
@@ -56,6 +56,13 @@
 * > Personaje principal de la película Toy Story Woody el vaquero. Se agregan más arquitecturas: IA-64, HP PA-RISC, MIPS (big endian), MIPS (little endian) y S/390. Incluye software criptográfico debido a que las restricciones para la exportación se habían relajado en EE.UU., y también incluyo KDE, ahora que los problemas de licencia con QT fueron resueltos. Con Bdale Garbee designado como líder del proyecto, y más de 900 desarrolladores de Debian, esta versión contenía alrededor de 8.500 paquetes binarios y 7 CD binarios en el juego oficial de CD.
 
 ## Debian 3.1 Sarge (6 June 2005)
+![imagen Debian 3.1](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-25-638.jpg)
+
+* > El sargento de los Hombres del Ejército de Plástico Verde. Se publicó un puerto AMD64 no oficial y se distribuyó a través del nuevo sitio de alojamiento del proyecto Alioth. 
+* > Nuevo instalador: debian-installer, una pieza de software modular que presenta detección automática de hardware, características de instalación desatendida y fue lanzada completamente traducida a más de treinta idiomas. También fue el primer lanzamiento que incluyó una suite ofimática completa: OpenOffice.org. Branden Robinson acababa de ser nombrado líder del proyecto. 
+* > Esta versión fue realizada por más de 900 desarrolladores de Debian y contenía alrededor de 15.400 paquetes binarios y 14 CD binarios en el conjunto oficial.
+
+## Debian 4.0 Etch (8 de abril de 2007)
 
 
 
