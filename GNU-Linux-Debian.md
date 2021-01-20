@@ -96,6 +96,14 @@
 * > El lanzamiento incluyó muchas mejoras de seguridad, más paquetes construidos con indicadores de compilador reforzados y un nuevo mecanismo needrestart para detectar subsistemas que tuvieron que reiniciarse para propagar actualizaciones de seguridad después de una actualización.
 
 ## Debian 9 Stretch (junio de 2017)
+![imagen Debian 9](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-31-638.jpg)
+
+* > El pulpo de goma con ventosas en sus ocho largos brazos que apareció en Toy Story 3.
+* > En esta versión se eliminó el soporte de la arquitectura powerpc, al tiempo que se incorporó la arquitectura mips64el. También introdujo paquetes para depuración a través de un repositorio nuevo en el archivo. 
+
+## Debian 10 Buster (July 2019)
+
+
 
 
 
