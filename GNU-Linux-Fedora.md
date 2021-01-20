@@ -105,4 +105,11 @@
 * > Cambios en el rango UID (Los valores de UID y GID para cuentas de usuario ahora empiezan en 1000, a diferencia de 500 como era en las versiones anteriores.)
 
 ## Fedora 17 (29 de mayo del 2012)
+![imagen 17](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_a7.jpeg)
+
+* > Incluye Gnome 3.4, ofreciendo soporte para renderizado por software para GNOME Shell
+* > Los dispositivos extraibles (memorias USB, Discos externos, etc) son montados en /run/media debido a cambion en udisks
+* > Los servicios ahora usan directorios temporales privados para mejorar la seguridad
+
+## Fedora 18 (15 de enero de 2013)
 
