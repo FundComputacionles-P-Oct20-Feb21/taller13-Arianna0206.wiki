@@ -34,3 +34,11 @@
 * >  Esta liberación introdujo el trabajo de arte DNA, reemplazando el Bubbles de Fedora Core 5. El nombre código deriva del infame villano, General Zod, que hace parte de la saga de Superman. Incluía soporte para Compiz, un administrador de ventanas para el X Window System y el AIGLX.Firefox 1.5 era su navegador web predeterminado y Smolt, una herramienta que permitía a los usuarios informar a los desarrolladores el hardware que usaban. 
 
 ## Fedora 7 (31 de mayo de 2007)
+![imagen core 7](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-11-638.jpg)
+
+* > La mayor diferencia entre Fedora Core 6 y Fedora 7 fue la fusión de los repositorios Core y Extras y el nuevo sistema para administrar esos paquetes. Contiene tres spins:
+* > Live - dos CD Vivos (uno para GNOME y uno para KDE)
+* > Fedora - un DVD que incluye la gran mayoría de paquetes disponibles;
+* > Everything - simplemente un árbol de instalación para ser usado para instalaciones mediante Internet y Yum.
+
+## Fedora 8 ( 8 de noviembre de 2007)
