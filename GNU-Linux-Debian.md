@@ -22,7 +22,7 @@
 ![imagen Debian 1.1](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian_1.1_buzz.jpg)
 
 * > Primera versión de Debian con un nombre en clave. Se tomó un personaje de las películas de Toy Story entre ellos Buzz Lightyear. 
-* >  Bruce Perens, había tomado la dirección del proyecto de Ian Murdock, estaba trabajando en Pixar compañía que producía películas. 
+* >  Bruce Perens, había tomado la dirección del proyecto de Ian Murdock trabajaba en Pixar compañía que producía películas. 
 * > Esta versión estaba completamente en formato ELF, usaba el núcleo Linux 2.0 y contenía 474 paquetes.
 
 ## Debian 1.2 Rex (12 de diciembre de 1996)
@@ -36,6 +36,11 @@
 * > La pastora Bo Peep, esta versión consistió en 974 paquetes a cargo de 200 desarrolladores.
 
 ## Debian 2.0 Hamm (24 de julio de 1998)
+![imagen Debian 2.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-21-638.jpg)
+
+* > El cerdito de la película Toy Story. Esta fue la primera versión multiplataforma de Debian, agregando soporte para arquitecturas de la serie Motorola 68000 con Ian Jackson como líder del proyecto, esta versión hizo la transición a libc6 y consistió en más de 1.500 paquetes mantenidos por más de 400 desarrolladores.
+
+## Debian 2.1 Slink (9 de marzo de 1999)
 
 
 
