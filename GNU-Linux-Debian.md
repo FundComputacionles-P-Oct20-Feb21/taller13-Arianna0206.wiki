@@ -21,15 +21,21 @@
 ## Debian 1.1 Buzz (17 de junio de 1996)
 ![imagen Debian 1.1](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian_1.1_buzz.jpg)
 
-* > Primera versión de Debian con un nombre en clave. Se tomó un personaje de las películas de Toy Story que es Buzz Lightyear. 
- Bruce Perens, había tomado la dirección del proyecto de Ian Murdock, estaba trabajando en Pixar compañía que producía películas. Esta versión estaba completamente en formato ELF, usaba el núcleo Linux 2.0 y contenía 474 paquetes.
+* > Primera versión de Debian con un nombre en clave. Se tomó un personaje de las películas de Toy Story entre ellos Buzz Lightyear. 
+* >  Bruce Perens, había tomado la dirección del proyecto de Ian Murdock, estaba trabajando en Pixar compañía que producía películas. 
+* > Esta versión estaba completamente en formato ELF, usaba el núcleo Linux 2.0 y contenía 474 paquetes.
 
 ## Debian 1.2 Rex (12 de diciembre de 1996)
 ![imagen Debian 1.2](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-19-638.jpg)
 
-* > Llamada así por el dinosaurio de plástico de la película Toy Story. Esta versión consistió en 848 paquetes mantenidos por 120 desarrolladores.
+* > El dinosaurio de plástico de la película Toy Story, esta versión consistió en 848 paquetes mantenidos por 120 desarrolladores.
 
 ## Debian 1.3 Bo (5 de junio de 1997)
+![imagen Debian 1.3](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-20-638.jpg)
+
+* > La pastora Bo Peep, esta versión consistió en 974 paquetes a cargo de 200 desarrolladores.
+
+## Debian 2.0 Hamm (24 de julio de 1998)
 
 
 
