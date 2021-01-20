@@ -1,6 +1,8 @@
 # Versiones de la distribución de GNU/Linux Debian
 ![imagen Debian](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/image_processing20201019-6771-1gk8yde.jpg)
 
+* > Es la madre de una gran parte de las distribuciones GNU/Linux que puedes encontrar hoy día, como es el caso de Ubuntu. Es un sistema de software libre, nacido en 1991 de la mano de Ian Murdoch y mantenido enteramente por la comunidad. Destaca por ser una de las distros más estables y robustas, lo que la hace ideal para utilizarse en servidores o en entornos críticos.
+
 ## Debian 0.01 hasta 0.90 (agosto-diciembre de 1993).
 
 ## Debian 0.91 (enero de 1994) 
@@ -102,6 +104,11 @@
 * > En esta versión se eliminó el soporte de la arquitectura powerpc, al tiempo que se incorporó la arquitectura mips64el. También introdujo paquetes para depuración a través de un repositorio nuevo en el archivo. 
 
 ## Debian 10 Buster (July 2019)
+![imagen Debian 10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/images-1.jpeg)
+
+* > El perro mascota de Andy de Toy Story. Debian incluyó por primera vez un marco de control de acceso obligatorio habilitado por defecto (AppArmor). También fue la primera versión de Debian que se distribuyó con programas basados en Rust como Firefox, ripgrep, fd, exa, etc. y un número significativo de bibliotecas basadas en Rust.
+
+## Debian 11 Bullseye (todavía sin fecha de publicación)
 
 
 
