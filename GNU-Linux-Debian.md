@@ -109,7 +109,14 @@
 * > El perro mascota de Andy de Toy Story. Debian incluyó por primera vez un marco de control de acceso obligatorio habilitado por defecto (AppArmor). También fue la primera versión de Debian que se distribuyó con programas basados en Rust como Firefox, ripgrep, fd, exa, etc. y un número significativo de bibliotecas basadas en Rust.
 
 ## Debian 11 Bullseye (todavía sin fecha de publicación)
+![imagen Debian 11](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-11-bullseye-primer-vistazo-futura-versión-desarrollo-imagen-destacada-blog-redigit.jpg)
 
+* > El caballo de madera de Woody que apareció en Toy Story 2.
+
+### Referencias Bibliográficas
+https://www.debian.org/doc/manuals/project-history/project-history.es.pdf
+https://www.xataka.com/servicios/debian-cumple-25-anos-estas-razones-que-ha-sido-crucial-para-historia-linux
+https://computernewage.com/gnu-linux/distribuciones/#debian
 
 
 
