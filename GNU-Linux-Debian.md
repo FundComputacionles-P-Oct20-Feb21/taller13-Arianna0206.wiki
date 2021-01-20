@@ -53,24 +53,30 @@
 ## Debian 3.0 Woody (19 de julio de 2002)
 ![imagen Debian 3.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-24-638.jpg)
 
-* > Personaje principal de la película Toy Story Woody el vaquero. Se agregan más arquitecturas: IA-64, HP PA-RISC, MIPS (big endian), MIPS (little endian) y S/390. Incluye software criptográfico debido a que las restricciones para la exportación se habían relajado en EE.UU., y también incluyo KDE, ahora que los problemas de licencia con QT fueron resueltos. Con Bdale Garbee designado como líder del proyecto, y más de 900 desarrolladores de Debian, esta versión contenía alrededor de 8.500 paquetes binarios y 7 CD binarios en el juego oficial de CD.
+* > Personaje principal de la película Toy Story Woody el vaquero. Se agregan más arquitecturas: IA-64, HP PA-RISC, MIPS (big endian), MIPS (little endian) y S/390. Incluye software criptográfico debido a que las restricciones para la exportación se habían relajado en EE.UU., y también incluyo KDE, ahora que los problemas de licencia con QT fueron resueltos. Esta versión contenía alrededor de 8.500 paquetes binarios y 7 CD binarios en el juego oficial de CD.
 
 ## Debian 3.1 Sarge (6 June 2005)
 ![imagen Debian 3.1](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-25-638.jpg)
 
 * > El sargento de los Hombres del Ejército de Plástico Verde. Se publicó un puerto AMD64 no oficial y se distribuyó a través del nuevo sitio de alojamiento del proyecto Alioth. 
-* > Nuevo instalador: debian-installer, una pieza de software modular que presenta detección automática de hardware, características de instalación desatendida y fue lanzada completamente traducida a más de treinta idiomas. También fue el primer lanzamiento que incluyó una suite ofimática completa: OpenOffice.org. Branden Robinson acababa de ser nombrado líder del proyecto. 
+* > Nuevo instalador: debian-installer, una pieza de software que presenta detección automática de hardware, características de instalación desatendida y fue lanzada completamente traducida a más de treinta idiomas. También fue el primer lanzamiento que incluyó una suite ofimática completa: OpenOffice.org.  
 * > Esta versión fue realizada por más de 900 desarrolladores de Debian y contenía alrededor de 15.400 paquetes binarios y 14 CD binarios en el conjunto oficial.
 
 ## Debian 4.0 Etch (8 de abril de 2007)
 ![imagen Debian 4.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-26-638.jpg)
 
 * > Pizarra mágica de la película. Se añadió una arquitectura: AMD64 y se eliminó el soporte oficial de m68k. Utilizaba el instalador de Debian (debian-installer), pero con la incorporación de un instalador gráfico, verificación criptográfica de los paquetes descargados, configuración de correo simplificada, una selección de escritorio más flexible, configuración regional simplificada pero mejorada y nuevos modos, incluyendo un modo rescate. 
-* > La versión gráfica del nuevo instalador proporcionaba soporte para scripts que usaran caracteres compuestos e idiomas complejos.
-* > Sam Hocevar fue nombrado líder del proyecto contaba con más de mil treinta desarrolladores de Debian. 
+* > La versión gráfica del nuevo instalador proporcionaba soporte para scripts que usaran caracteres compuestos e idiomas complejos. 
 * > Esta versión contenía alrededor de 18.000 paquetes binarios en los 20 CD binarios (3 DVD) del juego oficial de CD.
 
 ## Debian 5.0 Lenny (febrero de 2009)
+![imagen Debian 5.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-27-638.jpg)
+
+* > los prismáticos a cuerda de las películas de Toy Story. Se añadió una arquitectura: ARM EABI, que daba soporte para los nuevos procesadores ARM y hacía obsoleta la antigua adaptación para ARM. La adaptación para m68k no estaba incluida, aunque todavía se proporcionaba en la distribución inestable. Esta versión no incluía la adaptación para FreeBSD: aunque se había trabajado mucho para conseguirlo, todavía no cumplía los requisitos para ser incluida en esta versión.
+* > En esta versión se aumentó el número de dispositivos de dimensiones reducidas soportados al añadirse soporte para la plataforma Orion de Marvell, que se usaba en muchos dispositivos de almacenamiento y proporcionaba soporte para varios netbooks. 
+* > Fue también la primera versión que proporcionó implementaciones libres de la tecnología Java de Sun, haciendo posible la distribución de aplicaciones Java en la sección main.
+
+## Debian 6.0 Squeeze (febrero de 2011)
 
 
 
