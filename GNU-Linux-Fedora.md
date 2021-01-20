@@ -63,3 +63,12 @@
 * > NetBeans 6.1
 
 ## Fedora 11 (9 de junio de 2009)
+![imagen core 11](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-15-638.jpg)
+
+* > El arranque de sistema tarda aproximadamente 20 segundos en total. También se han incluido mejoras en el tiempo de apagado de sistema.
+* > Soporte de autentificación usando sensores de huella dactilar.
+* > Inclusión de Kernel ModeSetting para Intel, ATI y NVIDIA ayudando a acelerar el arranque gráfico.
+* > Firefox 3.5, Thunderbird 2, Xserver 1.6, RPM 4.7 y Python 2.6
+
+## Fedora 12 (25 de agosto de 2009)
+
