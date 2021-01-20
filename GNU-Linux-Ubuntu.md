@@ -91,7 +91,14 @@
 * > Nueva integración en el escritorio con Aplicaciones Web. Con esto el navegador Firefox consulta al usuario si quiere integrar un sitio como aplicación web, ello hace uso de notificaciones de escritorio, indicadores en el lanzador, acceso al menú de mensajería, también administrar imágenes, contactos, documentos en las secciones Fotos, Social, Archivos y carpetas, además de búsqueda de opciones de HUD. Se agregaron dos nuevas aplicaciones web al lanzador, Amazon y Ubuntu One Music.
 
 ## Ubuntu 13.04 (25 de abril de 2013)
+![imagen Ubuntu 13.04](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/ubuntu13-041.jpeg)
 
+* > Nuevos iconos de aplicaciones llegaron para Nautilus, Centro de software de Ubuntu, Actualización de software, el icono de Ubuntu y los iconos blancos de acceso del tablero de aplicaciones.
+* > Firefox recibió nueva interfaz de descargas y navegación de incógnito independiente sin la necesidad de cerrar ventanas activas. 
+* > Shotwell soporta la nueva API de Facebook Graph, nuevas animaciones en el modo de diapositivas, guardar detalles de documentos, navegación de carpetas en el panel y opción para remover el panel lateral. Rhythmbox utiliza un panel superior para importar carpetas de música, notificaciones más prominentes, y se removió el plug-in de integración con Ubuntu One Music Store.
+
+## Ubuntu 13.10 (7 de octubre de 2013)
+ 
 
 
 
