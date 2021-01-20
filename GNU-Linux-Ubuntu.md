@@ -55,6 +55,13 @@
 * >  Esta versión da una disminución drástica del tiempo de inicio del sistema, acceso casi inmediato al sacar al equipo de un estado de suspensión/hibernación, soporte para tarjetas de red 3G y una mejora de acceso a redes inalámbricas.
 
 ## Ubuntu 9.10 (29 de octubre de 2009)
-
+![imagen Ubuntu 9.10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_9f.jpeg)
 
 * > En esta versión se enfocaron esfuerzos en la mejora de la computación en nube utilizando la plataforma Eucalyptus, y se integró con Ubuntu One, un servicio que permite almacenar, sincronizar y compartir archivos en línea entre equipos con Ubuntu.
+
+## Ubuntu 10.04 LTS (29 de abril de 2010)
+
+* > Incorpora integración con Ubuntu One Music Store que permite comprar música en Internet, lo cual se complementa con el soporte por defecto para iPhone y iPod touch. Incorpora un menú llamado Me Menú, el cual facilita la administración de diferentes redes sociales, correo y mensajería instantánea.
+* > Incluyó la versión 2.0 del Centro de software de Ubuntu, que da la posibilidad de instalar paquetes individuales y tiene la capacidad de monitorizar los repositorios PPA que hayamos activado. Además se incluye un manual amigable para principiantes que se actualizará con cada nueva versión de Ubuntu.
+
+
