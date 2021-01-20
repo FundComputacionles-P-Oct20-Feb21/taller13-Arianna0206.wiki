@@ -76,4 +76,11 @@
 * > Se agrega mayor soporte para webcams y Empathy es la aplicación de mensajería instantánea por defecto. Los entornos de escritorio incluidos son GNOME 2.27.90 beta (apuntando a GNOME 2.28 para la versión final) y KDE 4.3. En el software de desarrollo son incluidas las versiones de Netbeans 6.7 y Eclipse 3.5
 
 ## Fedora 13 (25 de mayo de 2010)
+![imagen 13](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-17-638.jpg)
+
+* > Mejora en el inicio del sistema. Upstart se actualiza a la versión 0.6 lo que soluciona algunos bugs y mejora el rendimiento.
+* > Mejor soporte a cámaras web. Especialmente aquellas llamadas cámaras dual mode.
+* > Soporte 3D en tarjetas nvidia con el driver nouveau. Ahora los usuarios que posean una tarjeta Nvidia podrán tener acceso a aceleración 3d con un controlador totalmente de código abierto.
+
+## Fedora 14 (2 de noviembre de 2010)
 
