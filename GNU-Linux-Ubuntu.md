@@ -86,6 +86,11 @@
 * > El acceso de Inicio del tablero de Unity fue rediseñado, eliminando los 8 iconos grandes de acceso y fueron reemplazados por aplicaciones y archivos de uso más reciente. Se incluyó un nuevo acceso de Video en el tablero para buscar videos en línea y locales del computador. También se lanzó un nuevo buscador e invocador de menús llamado HUD (Head-up display) y fue implementado en las aplicaciones al presionar la tecla Alt.
 
 ## Ubuntu 12.10 (18 de octubre de 2012)
+![imagen Ubuntu 12.10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_a3.jpeg)
+
+* > Nueva integración en el escritorio con Aplicaciones Web. Con esto el navegador Firefox consulta al usuario si quiere integrar un sitio como aplicación web, ello hace uso de notificaciones de escritorio, indicadores en el lanzador, acceso al menú de mensajería, también administrar imágenes, contactos, documentos en las secciones Fotos, Social, Archivos y carpetas, además de búsqueda de opciones de HUD. Se agregaron dos nuevas aplicaciones web al lanzador, Amazon y Ubuntu One Music.
+
+## Ubuntu 13.04 (25 de abril de 2013)
 
 
 
