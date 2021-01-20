@@ -4,4 +4,9 @@
 * > Ubuntu Linux nace en 2004 con su primera versión, numerada como 4.10 debido al año y el mes de lanzamiento. Ubuntu se basa en el código de Debian, una de las distribuciones Linux más veteranas y que, a su vez, ha generado decenas de distros distintas. Con los años, Ubuntu se ha visto influenciada por Debian y viceversa, en ambos casos con el fin de ofrecer un Linux fácil de usar por cualquiera.
 
 ## Ubuntu 4.10 (20 de octubre de 2004)
+![imagen Ubuntu 4.10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/8GagQUL.jpg)
+
+* > Fue desarrollado sobre Debian GNU/Linux. El escritorio era de color rosa bastante claro, el naranja y el marrón simbolizaban las tribus sudafricanas. Un motivo por el que Ubuntu se puso en la cabeza desde su comienzo fue el Live CD, que ofrecía a los usuarios el poder probar Ubuntu sin necesidad de instalarlo.Ubuntu 4.10 fue la primera versión en ofrecer servicios «ShipIt», permitiendo a los usuarios ordenar CDs de instalación gratis.
+
+## Ubuntu 5.04 (8 de abril de 2005)
 
