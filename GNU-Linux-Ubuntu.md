@@ -60,8 +60,12 @@
 * > En esta versión se enfocaron esfuerzos en la mejora de la computación en nube utilizando la plataforma Eucalyptus, y se integró con Ubuntu One, un servicio que permite almacenar, sincronizar y compartir archivos en línea entre equipos con Ubuntu.
 
 ## Ubuntu 10.04 LTS (29 de abril de 2010)
+![imagen Ubuntu 10.04](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_a0.jpeg)
 
 * > Incorpora integración con Ubuntu One Music Store que permite comprar música en Internet, lo cual se complementa con el soporte por defecto para iPhone y iPod touch. Incorpora un menú llamado Me Menú, el cual facilita la administración de diferentes redes sociales, correo y mensajería instantánea.
 * > Incluyó la versión 2.0 del Centro de software de Ubuntu, que da la posibilidad de instalar paquetes individuales y tiene la capacidad de monitorizar los repositorios PPA que hayamos activado. Además se incluye un manual amigable para principiantes que se actualizará con cada nueva versión de Ubuntu.
+
+## Ubuntu 10.10 (10 de octubre de 2010)
+
 
 
