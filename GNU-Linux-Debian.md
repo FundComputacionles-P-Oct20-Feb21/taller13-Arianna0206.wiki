@@ -90,6 +90,12 @@
 * > Esta fue también la primera versión que permitió la instalación y el arranque desde dispositivos con firmware UEFI.
 
 ## Debian 8 Jessie (abril de 2015)
+![imagen Debian 8](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-30-638.jpg)
+
+* > La muñeca vaquera que apareció en Toy Story 2. Esta versión introdujo por primera vez el sistema systemd init por defecto. Se introdujeron dos nuevas arquitecturas: arm64 y ppc64el y se eliminaron tres arquitecturas: s390 reemplazada por s390x, ia64 y sparc. La arquitectura Sparc había estado presente en Debian durante 16 años, pero carecía del soporte del desarrollador para poder mantenerla en la distribución.
+* > El lanzamiento incluyó muchas mejoras de seguridad, más paquetes construidos con indicadores de compilador reforzados y un nuevo mecanismo needrestart para detectar subsistemas que tuvieron que reiniciarse para propagar actualizaciones de seguridad después de una actualización.
+
+## Debian 9 Stretch (junio de 2017)
 
 
 
