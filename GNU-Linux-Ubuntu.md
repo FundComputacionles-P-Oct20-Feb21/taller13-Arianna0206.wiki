@@ -98,7 +98,14 @@
 * > Shotwell soporta la nueva API de Facebook Graph, nuevas animaciones en el modo de diapositivas, guardar detalles de documentos, navegación de carpetas en el panel y opción para remover el panel lateral. Rhythmbox utiliza un panel superior para importar carpetas de música, notificaciones más prominentes, y se removió el plug-in de integración con Ubuntu One Music Store.
 
 ## Ubuntu 13.10 (7 de octubre de 2013)
- 
+![imagen Ubuntu 13.10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/450_1000-2.jpg)
+
+* > Nuevo reconocimiento de voz se integrará a HUD 2.0, gracias a herramientas de reconocimiento de voz como PocketSphinx, Julius y VoxForge. Contactos podrá editar la información de un contacto y también eliminar a un contacto. 
+* > El nuevo servidor gráfico Mir llegará por defecto a sustituir a X, e incluirá soporte para hardware gráfico de Intel, Nvidia y AMD que utilicen los controladores abiertos del sistema, en el caso de utilizar los controladores privativos se activará X por el momento, hasta que se solucione el soporte de controladores privativos en Mir para la versión 14.04 LTS.
+
+### Referencias Bibliográficas
+https://www.ecured.cu/Anexo:Historia_de_las_versiones_de_Ubuntu
+https://www.nettix.com.pe/documentacion/administracion/versiones-estables-de-ubuntu-y-cual-deberia-usar
 
 
 
