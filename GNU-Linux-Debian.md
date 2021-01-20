@@ -83,6 +83,13 @@
 * > Esta versión introdujo una secuencia de arranque basada en dependencias, lo que permitía el procesamiento en paralelo de los scripts de inicio y, en consecuencia, aceleraba el encendido del sistema.
 
 ## Debian 7.0 Wheezy (mayo de 2013)
+![imagen Debian 7.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-29-638.jpg)
+
+* > El pingüino de goma con una pajarita roja. Esta versión incluía una nueva arquitectura (armhf) e introdujo el soporte de multiarquitectura, que permitía que los usuarios instalaran en una misma máquina paquetes de múltiples arquitecturas. 
+* > Mejoras en el proceso de instalación permitieron, por primera vez, que personas con discapacidad visual instalaran el sistema gracias al uso de software de voz.
+* > Esta fue también la primera versión que permitió la instalación y el arranque desde dispositivos con firmware UEFI.
+
+## Debian 8 Jessie (abril de 2015)
 
 
 
