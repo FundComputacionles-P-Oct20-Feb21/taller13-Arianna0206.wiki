@@ -30,4 +30,9 @@
 * > Simbolizaba una transición de Dapper Drake a la inminente Feisty Fawn. Con un tiempo de arranque y apagado de sistema más rápido y la integración de Tomboy y F-Spot El trabajo de arte en Ubuntu pasó a ser más ligero y agradable a la vista.
 
 ## Ubuntu 7.04 (19 de abril de 2007)
+![imagen Ubuntu 7.04](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_9c.jpeg)
+
+* > Apareció con nuevas características de servidor incluyendo nuevos métodos que proporcionan facilidades para la instalación de códecs multimedia y controladores binarios, así como mejoras de red.
+
+## Ubuntu 7.10 (18 de octubre de 2007)
 
