@@ -25,4 +25,9 @@
 * > Ubuntu 6.06 permitió la instalación directamente en dispositivos removibles USB. 
 
 ## Ubuntu 6.10 (26 de octubre de 2006)
+![imagen Ubuntu 6.10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_9b.jpeg)
+
+* > Simbolizaba una transición de Dapper Drake a la inminente Feisty Fawn. Con un tiempo de arranque y apagado de sistema más rápido y la integración de Tomboy y F-Spot El trabajo de arte en Ubuntu pasó a ser más ligero y agradable a la vista.
+
+## Ubuntu 7.04 (19 de abril de 2007)
 
