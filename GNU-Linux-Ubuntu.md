@@ -9,4 +9,9 @@
 * > Fue desarrollado sobre Debian GNU/Linux. El escritorio era de color rosa bastante claro, el naranja y el marrón simbolizaban las tribus sudafricanas. Un motivo por el que Ubuntu se puso en la cabeza desde su comienzo fue el Live CD, que ofrecía a los usuarios el poder probar Ubuntu sin necesidad de instalarlo.Ubuntu 4.10 fue la primera versión en ofrecer servicios «ShipIt», permitiendo a los usuarios ordenar CDs de instalación gratis.
 
 ## Ubuntu 5.04 (8 de abril de 2005)
+![imagen Ubuntu 5.4](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/unity-filter-search.jpg)
+
+* > Ubuntu 5.04 añadió muchas características incluyendo un administrador de actualizaciones, soporte para notificador de actualización, readahead y grepmap, suspensión, hibernación y standby, escalado de frecuencia dinámica para procesadores, base de datos de hardware de Ubuntu, instalación Kickstart, y autenticación APT. Ubuntu 5.04 permitió la instalación desde dispositivos USB. Ubuntu 5.04 usó UTF-8 de forma prederminada. El Live CD fue mejorado y extendido a las versiones de x86-64 y Power PC. 
+
+## Ubuntu 5.10 (12 de octubre de 2005)
 
