@@ -76,6 +76,11 @@
 * > Esta versión marca el fin de Ubuntu Netbook Edition, puesto que se ha decidido fusionarla con la edición de escritorio. Esta versión recibió varios cambios en su apariencia, partiendo por la implementación de la interfaz de usuario Unity que incluye un lanzador izquierdo, un tablero con acceso a aplicaciones y una barra superior con indicadores y menús. Debido a Unity, no se utilizó GNOME Shell, ya que Unity es el shell creado por Canonical para Ubuntu, pero sí se emplearon todas las demás herramientas y aplicaciones de GNOME, como es habitual. En esta versión, Unity funciona con Compiz como compositor de ventanas, siendo este último mucho más rápido que el anterior compositor Mutter, utilizado en la versión 10.10 Netbook Edition.
 
 ## Ubuntu 11.10 (13 de octubre de 2011)
+![imagen Ubuntu 11.10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_a2.jpeg)
+
+* > El botón de Ubuntu en la barra superior fue borrado y puesto en el lanzador. Un nuevo acceso de Música fue integrado al tablero de Unity en la parte inferior. Las categorías en los accesos del tablero ahora son botones que aparecen al lado derecho. Ubuntu 11.10 utiliza imágenes ISO híbridas, esto permitirá copiar directamente los archivos de la imagen ISO de Ubuntu en un dispositivo USB y correr el LiveUSB desde ahí, sin la necesidad de terceras aplicaciones.
+
+## Ubuntu 12.04 LTS (26 de abril de 2012)
 
 
 
