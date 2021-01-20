@@ -98,4 +98,11 @@
 * > Gestor de proyectos Java, comprensión del proyecto, y herramienta de construcción.
 
 ## Fedora 16 (8 de noviembre de 2011)
+![imagen 16](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_a6.jpeg)
+
+* > Soporte mejorado para la nube incluyendo Aeolus Conductor, Condor Cloud, HekaFS, OpenStack y pacemaker-cloud
+* > Complemento en GCC Python Plugin, abarca las versiones de python 2 y 3
+* > Cambios en el rango UID (Los valores de UID y GID para cuentas de usuario ahora empiezan en 1000, a diferencia de 500 como era en las versiones anteriores.)
+
+## Fedora 17 (29 de mayo del 2012)
 
