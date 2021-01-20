@@ -125,4 +125,13 @@
 * > Verificación de la firma de paquetes durante la instalación del S.O.
 
 ## Fedora 20 (17 de diciembre del 2013)
+![imagen 20](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_a8.jpeg)
+
+* > Reemplazo de gnome-packagekit frontend con un nuevo instalador de aplicaciones gnome-software
+* > Ya no se instala un MTA por defecto
+* > Actualización a Ruby on Rails 4
+
+### Referencias Bibliográficas
+https://fedorianoshn.wordpress.com/2011/03/03/versiones-de-fedora/
+
 
