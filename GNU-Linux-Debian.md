@@ -63,6 +63,14 @@
 * > Esta versión fue realizada por más de 900 desarrolladores de Debian y contenía alrededor de 15.400 paquetes binarios y 14 CD binarios en el conjunto oficial.
 
 ## Debian 4.0 Etch (8 de abril de 2007)
+![imagen Debian 4.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-26-638.jpg)
+
+* > Pizarra mágica de la película. Se añadió una arquitectura: AMD64 y se eliminó el soporte oficial de m68k. Utilizaba el instalador de Debian (debian-installer), pero con la incorporación de un instalador gráfico, verificación criptográfica de los paquetes descargados, configuración de correo simplificada, una selección de escritorio más flexible, configuración regional simplificada pero mejorada y nuevos modos, incluyendo un modo rescate. 
+* > La versión gráfica del nuevo instalador proporcionaba soporte para scripts que usaran caracteres compuestos e idiomas complejos.
+* > Sam Hocevar fue nombrado líder del proyecto contaba con más de mil treinta desarrolladores de Debian. 
+* > Esta versión contenía alrededor de 18.000 paquetes binarios en los 20 CD binarios (3 DVD) del juego oficial de CD.
+
+## Debian 5.0 Lenny (febrero de 2009)
 
 
 
