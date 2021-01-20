@@ -50,4 +50,11 @@
 * > Destacaba por sus mejoras como: una cuenta de invitado, interacción escalable entre el escritorio y el dispositivo móvil, mejora de la conectividad con Internet, un directorio privado y cifrado para los usuarios, la posibilidad de crear un Live USB y la esperada recompilación automática de los controladores del núcleo gracias a la herramienta DKMS.
 
 ## Ubuntu 9.04 (23 de abril de 2009)
+![imagen Ubuntu 9.04](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/2852864134_d475c0ce68.jpg)
 
+* >  Esta versión da una disminución drástica del tiempo de inicio del sistema, acceso casi inmediato al sacar al equipo de un estado de suspensión/hibernación, soporte para tarjetas de red 3G y una mejora de acceso a redes inalámbricas.
+
+## Ubuntu 9.10 (29 de octubre de 2009)
+
+
+* > En esta versión se enfocaron esfuerzos en la mejora de la computación en nube utilizando la plataforma Eucalyptus, y se integró con Ubuntu One, un servicio que permite almacenar, sincronizar y compartir archivos en línea entre equipos con Ubuntu.
