@@ -14,4 +14,9 @@
 * > Ubuntu 5.04 añadió muchas características incluyendo un administrador de actualizaciones, soporte para notificador de actualización, readahead y grepmap, suspensión, hibernación y standby, escalado de frecuencia dinámica para procesadores, base de datos de hardware de Ubuntu, instalación Kickstart, y autenticación APT. Ubuntu 5.04 permitió la instalación desde dispositivos USB. Ubuntu 5.04 usó UTF-8 de forma prederminada. El Live CD fue mejorado y extendido a las versiones de x86-64 y Power PC. 
 
 ## Ubuntu 5.10 (12 de octubre de 2005)
+![imagen Ubuntu 5.10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/Ubuntu-Linux_3.jpg)
+
+* > Esta versión añadió varias características nuevas incluyendo un gestor de arranque gráfico (Usplash), una herramienta para añadir y quitar aplicaciones, un editor de menú (alacarte), un selector de lenguaje, soporte para Logical Volume Manager, soporte completo para impresoras Hewlett-Packard, soporte para OEM, e integración con Launchpad para el reporte de bugs y desarrollo de software.
+
+## Ubuntu 6.06 LTS (1 de junio de 2006)
 
