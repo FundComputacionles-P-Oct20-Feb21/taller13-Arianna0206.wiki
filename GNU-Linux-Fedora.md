@@ -71,4 +71,9 @@
 * > Firefox 3.5, Thunderbird 2, Xserver 1.6, RPM 4.7 y Python 2.6
 
 ## Fedora 12 (25 de agosto de 2009)
+![imagen 12](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-16-638.jpg)
+
+* > Se agrega mayor soporte para webcams y Empathy es la aplicación de mensajería instantánea por defecto. Los entornos de escritorio incluidos son GNOME 2.27.90 beta (apuntando a GNOME 2.28 para la versión final) y KDE 4.3. En el software de desarrollo son incluidas las versiones de Netbeans 6.7 y Eclipse 3.5
+
+## Fedora 13 (25 de mayo de 2010)
 
