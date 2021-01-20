@@ -56,3 +56,10 @@
 * > OpenJDK 6 reemplaza a IcedTea
 
 ## Fedora 10 ( 25 de noviembre de 2008)
+![imagen core 10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-14-638.jpg)
+
+* > Arranque más rápido y animado usando Plymouth 
+* > Mejor soporte para webcams.
+* > NetBeans 6.1
+
+## Fedora 11 (9 de junio de 2009)
