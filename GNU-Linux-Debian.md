@@ -74,7 +74,7 @@
 ## Debian 5.0 Lenny (febrero de 2009)
 ![imagen Debian 5.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-27-638.jpg)
 
-* > los prismáticos a cuerda de las películas de Toy Story. Se añadió una arquitectura: ARM EABI, que daba soporte para los nuevos procesadores ARM y hacía obsoleta la antigua adaptación para ARM. La adaptación para m68k no estaba incluida, aunque todavía se proporcionaba en la distribución inestable. Esta versión no incluía la adaptación para FreeBSD: aunque se había trabajado mucho para conseguirlo, todavía no cumplía los requisitos para ser incluida en esta versión.
+* > los prismáticos a cuerda de las películas de Toy Story. Se añadió una arquitectura: ARM EABI, que daba soporte para los nuevos procesadores ARM y hacía obsoleta la antigua adaptación para ARM. 
 * > En esta versión se aumentó el número de dispositivos de dimensiones reducidas soportados al añadirse soporte para la plataforma Orion de Marvell, que se usaba en muchos dispositivos de almacenamiento y proporcionaba soporte para varios netbooks. 
 * > Fue también la primera versión que proporcionó implementaciones libres de la tecnología Java de Sun, haciendo posible la distribución de aplicaciones Java en la sección main.
 
