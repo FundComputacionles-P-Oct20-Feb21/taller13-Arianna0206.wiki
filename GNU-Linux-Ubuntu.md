@@ -45,6 +45,9 @@
 * > la inclusión por defecto de nuevas aplicaciones como: Tracker, Brasero, Transmission, Vinagre VNC, y PulseAudio.
 
 ## Ubuntu 8.10 (30 de octubre de 2008)
-
+![imagen Ubuntu 8.10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/1.jpg)
 
 * > Destacaba por sus mejoras como: una cuenta de invitado, interacción escalable entre el escritorio y el dispositivo móvil, mejora de la conectividad con Internet, un directorio privado y cifrado para los usuarios, la posibilidad de crear un Live USB y la esperada recompilación automática de los controladores del núcleo gracias a la herramienta DKMS.
+
+## Ubuntu 9.04 (23 de abril de 2009)
+
