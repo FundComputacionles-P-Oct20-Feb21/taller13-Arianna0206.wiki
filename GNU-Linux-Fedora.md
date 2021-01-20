@@ -112,4 +112,10 @@
 * > Los servicios ahora usan directorios temporales privados para mejorar la seguridad
 
 ## Fedora 18 (15 de enero de 2013)
+![imagen 18](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/activities.jpeg)
+
+* > Reescritura del instalador Anaconda.Problema conocido, el instalador no infiere correctamente el sistema de referencia del reloj (UTC vs local), y no se puede corregir porque dicho instalador carece de selector.
+* > Introducción de Federated File System (abreviado FedFS). Un mecanismo extensible y estandarizado en el que administradores de sistema pueden construir un solo sistema de archivos en un ambiente de múltiples servidores.
+
+## Fedora 19 (2 de julio de 2013)
 
