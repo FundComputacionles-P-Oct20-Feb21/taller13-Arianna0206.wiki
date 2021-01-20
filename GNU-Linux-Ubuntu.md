@@ -40,6 +40,11 @@
 * >  Incluía mayor seguridad gracias al AppArmor security framework, una mayor velocidad en la búsqueda de archivos, un administrador de complementos de Firefox, una herramienta de configuración gráfica para el X.org y un soporte mejorado del sistema de archivos NTFS.  Para la versión para servidores, los usuarios que posean soporte comercial pueden acceder a la herramienta Landscape para manejo y monitorización de sistemas.
 
 ## Ubuntu 8.04 LTS (24 de abril de 2008)
-
+![imagen Ubuntu 8.04](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/Goodbye-Ubuntu-8-04-LTS-2.jpg)
 
 * > la inclusión por defecto de nuevas aplicaciones como: Tracker, Brasero, Transmission, Vinagre VNC, y PulseAudio.
+
+## Ubuntu 8.10 (30 de octubre de 2008)
+
+
+* > Destacaba por sus mejoras como: una cuenta de invitado, interacción escalable entre el escritorio y el dispositivo móvil, mejora de la conectividad con Internet, un directorio privado y cifrado para los usuarios, la posibilidad de crear un Live USB y la esperada recompilación automática de los controladores del núcleo gracias a la herramienta DKMS.
