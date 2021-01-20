@@ -19,3 +19,8 @@
 * > Esta fue la primera versión que incluyó el navegador web Mozilla Firefox, así como soporte para idiomas índicos. Reemplazó a LILO por GRUB. SELinux fue activado por defecto, pero con una nueva política. Fedora Core 3 incluía la versión 2.6 del kernel Linux, GNOME 2.8 y KDE 3.3.0. Fedora Core 3 fue además la primera distribución en incluir el nuevo repositorio Fedora Extras.
 
 ## Fedora Core 4 ( 13 de junio de 2005)
+![imagen Fedora core 4](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-8-638.jpg)
+
+* > Esta versión introdujo el tema Clearlooks, el cual estaba inspirado por el tema Red Hat Bluecurve. Además incluía la última versión de la suite de oficina, OpenOffice.org 2.0, así como Xen, un marco libre y de alto rendimiento para virtualización. Por último se introdujo soporte para los procesadores PowerPC (aquellos que en su momento fueron utilizados por los computadores de Apple) y más de 80 nuevas políticas para SELinux.
+
+## Fedora Core 5 ( 20 de marzo de 2006)
