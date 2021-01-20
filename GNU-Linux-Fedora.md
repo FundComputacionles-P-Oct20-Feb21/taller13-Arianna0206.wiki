@@ -118,4 +118,11 @@
 * > Introducción de Federated File System (abreviado FedFS). Un mecanismo extensible y estandarizado en el que administradores de sistema pueden construir un solo sistema de archivos en un ambiente de múltiples servidores.
 
 ## Fedora 19 (2 de julio de 2013)
+![imagen 19](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/450_1000-3.jpg)
+
+* > Compatibilidad con sistemas de impresión 3D (como RepRap)
+* > Syslinux como alternativa cargador de arranque, opción que implica reemplazar grub2
+* > Verificación de la firma de paquetes durante la instalación del S.O.
+
+## Fedora 20 (17 de diciembre del 2013)
 
