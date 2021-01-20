@@ -35,4 +35,11 @@
 * > Apareció con nuevas características de servidor incluyendo nuevos métodos que proporcionan facilidades para la instalación de códecs multimedia y controladores binarios, así como mejoras de red.
 
 ## Ubuntu 7.10 (18 de octubre de 2007)
+![imagen Ubuntu 7.10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_9d.jpeg)
 
+* >  Incluía mayor seguridad gracias al AppArmor security framework, una mayor velocidad en la búsqueda de archivos, un administrador de complementos de Firefox, una herramienta de configuración gráfica para el X.org y un soporte mejorado del sistema de archivos NTFS.  Para la versión para servidores, los usuarios que posean soporte comercial pueden acceder a la herramienta Landscape para manejo y monitorización de sistemas.
+
+## Ubuntu 8.04 LTS (24 de abril de 2008)
+
+
+* > la inclusión por defecto de nuevas aplicaciones como: Tracker, Brasero, Transmission, Vinagre VNC, y PulseAudio.
