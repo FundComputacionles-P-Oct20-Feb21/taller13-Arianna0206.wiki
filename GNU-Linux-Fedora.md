@@ -1,1 +1,6 @@
 # Versiones de la distribución de GNU/Linux Fedora
+![imagen Fedora](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_a4.jpeg)
+
+* > Fedora es una distribución desarrollada y mantenida por una gran comunidad formada por desarrolladores, ingenieros y diseñadores repartidos por todo el mundo. Fedora está apoyado por Red Hat. Esto significa que, al estar apoyada por la mayor empresa de código abierto, tanto esta distro, como cualquiera basada en ella, tendrá soporte adecuado, parches de día cero y estará siempre a la última en tecnología.
+
+## Fedora Core 1 (6 de noviembre de 2003)
