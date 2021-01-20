@@ -90,4 +90,12 @@
 * > Incluye el compilador D (LDC) y la biblioteca de tiempo de ejecución estándar del lenguaje D (Tango).
 
 ## Fedora 15 (24 de mayo de 2011)
+![imagen 15](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fedora-15-search-live.jpg)
+
+* > En servidores Dell y HP con múltiples puertos de red en la placa base, el nombre de las interfaces es emX en vez de ethX (Consistent Network Device Naming).
+* > Plugin para el navegador la ejecución de applets java.
+* > Provee un ambiente de desarrollo y simulación en robótica preparado y listo (out-of-the-box)
+* > Gestor de proyectos Java, comprensión del proyecto, y herramienta de construcción.
+
+## Fedora 16 (8 de noviembre de 2011)
 
