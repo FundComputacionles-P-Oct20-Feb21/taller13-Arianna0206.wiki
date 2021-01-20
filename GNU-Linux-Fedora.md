@@ -24,3 +24,8 @@
 * > Esta versión introdujo el tema Clearlooks, el cual estaba inspirado por el tema Red Hat Bluecurve. Además incluía la última versión de la suite de oficina, OpenOffice.org 2.0, así como Xen, un marco libre y de alto rendimiento para virtualización. Por último se introdujo soporte para los procesadores PowerPC (aquellos que en su momento fueron utilizados por los computadores de Apple) y más de 80 nuevas políticas para SELinux.
 
 ## Fedora Core 5 ( 20 de marzo de 2006)
+![imagen Fedora core 5](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-9-638.jpg)
+
+* > Fue la primera versión en incluir Mono y diversas herramientas construidas con esta tecnología como Beagle, F-Spot y Tomboy. También introdujo una herramienta de administración de paquetes como pup y pirut.
+
+## Fedora Core 6 ( 24 de octubre de 2006)
