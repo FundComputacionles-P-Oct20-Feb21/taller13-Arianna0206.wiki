@@ -43,9 +43,14 @@
 ## Debian 2.1 Slink (9 de marzo de 1999)
 ![imagen Debian 2.1](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-22-638.jpg)
 
-* > El perrito de la película. Se agregaron dos arquitecturas más: Alpha y SPARC. Con Wichert Akkerman como líder del proyecto, esta versión consistía en unos 2.250 paquetes y requería 2 CD en el juego oficial de CD. La innovación técnica clave fue la introducción de apt, una nueva interfaz para la administración de paquetes. Esta apt estableció un nuevo paradigma para la adquisición de paquetes y su instalación en sistemas operativos de software libre.
+* > El perrito de la película. Se agregaron dos arquitecturas más: Alpha y SPARC con Wichert Akkerman como líder del proyecto, esta versión consistió de unos 2.250 paquetes y requería 2 CD en el juego oficial de CD. La innovación técnica clave fue la introducción de apt, una nueva interfaz para la administración de paquetes. Esta apt estableció un nuevo paradigma para la adquisición de paquetes y su instalación en sistemas operativos de software libre.
 
 ## Debian 2.2 Potato (15 de agosto de 2000)
+![imagen Debian 2.2](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-23-638.jpg)
+
+* > El Señor Patata de la película Toy Story. Esta versión agregó soporte para las arquitecturas PowerPC y ARM con Wichert todavía como líder del proyecto, esta versión consistió en más de 3.900 paquetes binarios derivados de más de 2.600 paquetes fuente mantenidos por más de 450 desarrolladores de Debian.
+
+## Debian 3.0 Woody (19 de julio de 2002)
 
 
 
