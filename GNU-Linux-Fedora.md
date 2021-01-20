@@ -29,3 +29,8 @@
 * > Fue la primera versión en incluir Mono y diversas herramientas construidas con esta tecnología como Beagle, F-Spot y Tomboy. También introdujo una herramienta de administración de paquetes como pup y pirut.
 
 ## Fedora Core 6 ( 24 de octubre de 2006)
+![imagen Fedora core 6](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-10-638.jpg)
+
+* >  Esta liberación introdujo el trabajo de arte DNA, reemplazando el Bubbles de Fedora Core 5. El nombre código deriva del infame villano, General Zod, que hace parte de la saga de Superman. Incluía soporte para Compiz, un administrador de ventanas para el X Window System y el AIGLX.Firefox 1.5 era su navegador web predeterminado y Smolt, una herramienta que permitía a los usuarios informar a los desarrolladores el hardware que usaban. 
+
+## Fedora 7 (31 de mayo de 2007)
