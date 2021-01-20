@@ -19,4 +19,10 @@
 * > Esta versión añadió varias características nuevas incluyendo un gestor de arranque gráfico (Usplash), una herramienta para añadir y quitar aplicaciones, un editor de menú (alacarte), un selector de lenguaje, soporte para Logical Volume Manager, soporte completo para impresoras Hewlett-Packard, soporte para OEM, e integración con Launchpad para el reporte de bugs y desarrollo de software.
 
 ## Ubuntu 6.06 LTS (1 de junio de 2006)
+![imagen Ubuntu 6.06](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/Ubuntu-Dapper-Drake_1.jpg)
+
+* > Ubuntu 6.06 incluyó varias características nuevas, incluyendo tener el Live CD y el CD de instalación combinados en un solo disco, un instalador gráfico en el Live CD (Ubiquity), Usplash en el apagado como en el encendido, una nuevo administrador de conexiones de red, tema de escritorio implementado usando las convenciones de Tango, basado en Clearlooks y con colores naranjas en vez de cafés, y un instalador gráfico (GDebi) para paquetes de software. 
+* > Ubuntu 6.06 permitió la instalación directamente en dispositivos removibles USB. 
+
+## Ubuntu 6.10 (26 de octubre de 2006)
 
