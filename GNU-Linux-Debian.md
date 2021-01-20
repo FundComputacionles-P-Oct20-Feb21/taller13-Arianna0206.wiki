@@ -77,6 +77,12 @@
 * > Fue también la primera versión que proporcionó implementaciones libres de la tecnología Java de Sun, haciendo posible la distribución de aplicaciones Java en la sección main.
 
 ## Debian 6.0 Squeeze (febrero de 2011)
+![imagen Debian 6.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-28-638.jpg)
+
+* > Los alienígenas verdes con tres ojos. Se eliminaron dos arquitecturas alpha y hppa, por se incorporaron como avance tecnológico dos arquitecturas de la nueva adaptación para FreeBSD kfreebsd-i386 y kfreebsd-amd64, incluyendo el núcleo y herramientas del espacio de usuario, así como software común de servidor aunque todavía sin funcionalidades avanzadas de escritorio. 
+* > Esta versión introdujo una secuencia de arranque basada en dependencias, lo que permitía el procesamiento en paralelo de los scripts de inicio y, en consecuencia, aceleraba el encendido del sistema.
+
+## Debian 7.0 Wheezy (mayo de 2013)
 
 
 
