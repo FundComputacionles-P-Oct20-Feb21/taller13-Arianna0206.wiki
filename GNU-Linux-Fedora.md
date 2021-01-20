@@ -83,4 +83,11 @@
 * > Soporte 3D en tarjetas nvidia con el driver nouveau. Ahora los usuarios que posean una tarjeta Nvidia podrán tener acceso a aceleración 3d con un controlador totalmente de código abierto.
 
 ## Fedora 14 (2 de noviembre de 2010)
+![imagen 14](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-18-638.jpg)
+
+* > Actualización de la pila de Fedora Eclipse al lanzamiento de Helios
+* > NetBeans IDE actualizado a la versión 6.9
+* > Incluye el compilador D (LDC) y la biblioteca de tiempo de ejecución estándar del lenguaje D (Tango).
+
+## Fedora 15 (24 de mayo de 2011)
 
