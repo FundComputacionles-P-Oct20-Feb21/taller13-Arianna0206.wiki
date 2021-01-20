@@ -81,6 +81,13 @@
 * > El botón de Ubuntu en la barra superior fue borrado y puesto en el lanzador. Un nuevo acceso de Música fue integrado al tablero de Unity en la parte inferior. Las categorías en los accesos del tablero ahora son botones que aparecen al lado derecho. Ubuntu 11.10 utiliza imágenes ISO híbridas, esto permitirá copiar directamente los archivos de la imagen ISO de Ubuntu en un dispositivo USB y correr el LiveUSB desde ahí, sin la necesidad de terceras aplicaciones.
 
 ## Ubuntu 12.04 LTS (26 de abril de 2012)
+![imagen Ubuntu 12.04](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/ubuntu-12-04-alpha-2-630x343.jpg)
+
+* > El acceso de Inicio del tablero de Unity fue rediseñado, eliminando los 8 iconos grandes de acceso y fueron reemplazados por aplicaciones y archivos de uso más reciente. Se incluyó un nuevo acceso de Video en el tablero para buscar videos en línea y locales del computador. También se lanzó un nuevo buscador e invocador de menús llamado HUD (Head-up display) y fue implementado en las aplicaciones al presionar la tecla Alt.
+
+## Ubuntu 12.10 (18 de octubre de 2012)
+
+
 
 
 
