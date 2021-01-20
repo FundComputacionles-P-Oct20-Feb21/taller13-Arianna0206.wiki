@@ -66,6 +66,11 @@
 * > Incluyó la versión 2.0 del Centro de software de Ubuntu, que da la posibilidad de instalar paquetes individuales y tiene la capacidad de monitorizar los repositorios PPA que hayamos activado. Además se incluye un manual amigable para principiantes que se actualizará con cada nueva versión de Ubuntu.
 
 ## Ubuntu 10.10 (10 de octubre de 2010)
+![imagen Ubuntu 10.10](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/ubuntu_10_10.jpg)
+
+* > Se enfoca en su versión para netbooks, con cambios en el diseño y experiencia de usuario. La versión para escritorio, con mejoras de diseño y de nivel técnico. La versión para netbooks incluye el entorno de escritorio Unity, siguiendo la misma línea de diseño utilizada en GNOME 3.0. Se implementó un menú de aplicaciones global y los botones de controles de ventana (cerrar, minimizar, maximizar) en la barra superior. También se eliminaron todos los notificadores de terceros de la barra superior, que están siendo reemplazados por nuevos indicadores con menús desplegables.
+
+## Ubuntu 11.04 (28 de abril de 2011)
 
 
 
