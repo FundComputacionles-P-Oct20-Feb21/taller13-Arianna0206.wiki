@@ -49,3 +49,10 @@
 * > Mejor soporte a computadores portátiles - mejoras en el kernel para reducir la carga en la batería, desactivando las tareas del cronómetro en el trasfondo cuando funciona con la batería y controladores adicionales para enrutadores inalámbricos.
 
 ## Fedora 9 (13 de mayo de 2008)
+![imagen core 9](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-13-638.jpg)
+
+* > Se incluye PackageKit como Front-end para YUM, reemplazando al gestor de paquetes por defecto (Pirut).
+* > Muchas mejoras en el instalador Anaconda.
+* > OpenJDK 6 reemplaza a IcedTea
+
+## Fedora 10 ( 25 de noviembre de 2008)
