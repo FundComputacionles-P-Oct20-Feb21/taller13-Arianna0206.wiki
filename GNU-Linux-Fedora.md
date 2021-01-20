@@ -9,4 +9,8 @@
 * > Su nombre en código fue «Yarrow». Se basó en Red Hat Linux 9 e incorporó la versión 2.4.19 del kernel de Linux, el GNOME 2.4.0-1 y el KDE 3.1.4-6.
 
 ## Fedora Core 2 (18 de mayo de 2004)
- 
+![imagen Fedora core 2](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-6-638.jpg)
+
+* >  Incluía la versión 2.6 del kernel Linux, GNOME 2.6, KDE 3.2.2, y SELinux que fue desactivado por defecto debido a que alteraba radicalmente la forma en que el sistema funcionaba. XFree86 fue reemplazada por el nuevo X.org, una liberación emergente a la versión oficial X11R6, el cual incluía adicionalmente un número de actualizaciones de Xrender, Xft, Xcursor, librerías de fontconfig y otras mejoras significativas.
+
+## Fedora Core 3 (8 de noviembre de 2004)
