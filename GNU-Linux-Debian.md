@@ -51,6 +51,11 @@
 * > El Señor Patata de la película Toy Story. Esta versión agregó soporte para las arquitecturas PowerPC y ARM con Wichert todavía como líder del proyecto, esta versión consistió en más de 3.900 paquetes binarios derivados de más de 2.600 paquetes fuente mantenidos por más de 450 desarrolladores de Debian.
 
 ## Debian 3.0 Woody (19 de julio de 2002)
+![imagen Debian 3.0](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/debian-jessie-24-638.jpg)
+
+* > Personaje principal de la película Toy Story Woody el vaquero. Se agregan más arquitecturas: IA-64, HP PA-RISC, MIPS (big endian), MIPS (little endian) y S/390. Incluye software criptográfico debido a que las restricciones para la exportación se habían relajado en EE.UU., y también incluyo KDE, ahora que los problemas de licencia con QT fueron resueltos. Con Bdale Garbee designado como líder del proyecto, y más de 900 desarrolladores de Debian, esta versión contenía alrededor de 8.500 paquetes binarios y 7 CD binarios en el juego oficial de CD.
+
+## Debian 3.1 Sarge (6 June 2005)
 
 
 
