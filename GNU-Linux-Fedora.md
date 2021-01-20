@@ -42,3 +42,10 @@
 * > Everything - simplemente un árbol de instalación para ser usado para instalaciones mediante Internet y Yum.
 
 ## Fedora 8 ( 8 de noviembre de 2007)
+![imagen core 8](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/sistema-operativo-fedora-12-638.jpg)
+
+* > PulseAudio - un demonio de sonido que le permite al usuario controlar el audio en diferentes aplicaciones. Fedora es la primera distribución en tenerlo activado por defecto.
+* > IcedTea - un proyecto que intenta llevar el OpenJDK a Fedora mediante el reemplazo de código.
+* > Mejor soporte a computadores portátiles - mejoras en el kernel para reducir la carga en la batería, desactivando las tareas del cronómetro en el trasfondo cuando funciona con la batería y controladores adicionales para enrutadores inalámbricos.
+
+## Fedora 9 (13 de mayo de 2008)
