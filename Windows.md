@@ -1,5 +1,6 @@
 # Versiones de Windows 
 ![imagen windows](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/1555967596_831416_1555967688_noticia_normal.jpg)
+![imagen 1](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_a9.jpeg)
 
 
 
