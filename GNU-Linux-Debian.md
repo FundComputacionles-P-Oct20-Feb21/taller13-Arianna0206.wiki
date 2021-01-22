@@ -5,6 +5,7 @@
 
 ![imagen 1](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_af.jpeg)
 ![imagen 2](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_b0.jpeg)
+![imagen 3](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller13-Arianna0206/main/fullsizeoutput_b1.jpeg)
 
 ### Referencias Bibliográficas
 https://www.debian.org/doc/manuals/project-history/project-history.es.pdf
